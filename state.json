@@ -1,5 +1,5 @@
 {
- "day": 30,
+ "day": 31,
  "done": [
   "Projectile motion: which angle throws the farthest?",
   "Orbits: why the Moon doesn't fall down to Earth (it falls – and keeps missing)",
@@ -19,16 +19,14 @@
   "How noise-cancelling headphones work (destructive interference)",
   "Why higher satellites move slower (orbital speed)",
   "Escape velocity: how fast you need to leave Earth for good",
-  "How a rainbow forms (dispersion and the 42° angle)"
+  "How a rainbow forms (dispersion and the 42° angle)",
+  "Why a truck is harder to stop than a car (momentum)"
  ],
  "pending": {
-  "day": 30,
-  "topic": "How a rainbow forms (dispersion and the 42° angle)",
-  "episode": "episodes/e030_how_a_rainbow_forms_dispersion_and_the_4.py",
-  "title": "Why rainbows appear at 42 degrees #physics #shorts",
-  "published": {
-   "instagram": "18019365614752053"
-  }
+  "day": 31,
+  "topic": "Why a truck is harder to stop than a car (momentum)",
+  "episode": "episodes/e031_why_a_truck_is_harder_to_stop_than_a_car.py",
+  "title": "Why is a truck harder to stop? #physics #shorts"
  },
  "published": [
   {
