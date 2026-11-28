@@ -26,7 +26,10 @@
   "day": 31,
   "topic": "Why a truck is harder to stop than a car (momentum)",
   "episode": "episodes/e031_why_a_truck_is_harder_to_stop_than_a_car.py",
-  "title": "Why is a truck harder to stop? #physics #shorts"
+  "title": "Why is a truck harder to stop? #physics #shorts",
+  "published": {
+   "instagram": "18133949731699433"
+  }
  },
  "published": [
   {
@@ -133,6 +136,12 @@
    "day": 30,
    "results": {
     "instagram": "18019365614752053"
+   }
+  },
+  {
+   "day": 31,
+   "results": {
+    "instagram": "18133949731699433"
    }
   }
  ]
