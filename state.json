@@ -1,5 +1,5 @@
 {
- "day": 31,
+ "day": 32,
  "done": [
   "Projectile motion: which angle throws the farthest?",
   "Orbits: why the Moon doesn't fall down to Earth (it falls – and keeps missing)",
@@ -20,16 +20,14 @@
   "Why higher satellites move slower (orbital speed)",
   "Escape velocity: how fast you need to leave Earth for good",
   "How a rainbow forms (dispersion and the 42° angle)",
-  "Why a truck is harder to stop than a car (momentum)"
+  "Why a truck is harder to stop than a car (momentum)",
+  "Centripetal force: why you seem to slide outward in a turn"
  ],
  "pending": {
-  "day": 31,
-  "topic": "Why a truck is harder to stop than a car (momentum)",
-  "episode": "episodes/e031_why_a_truck_is_harder_to_stop_than_a_car.py",
-  "title": "Why is a truck harder to stop? #physics #shorts",
-  "published": {
-   "instagram": "18133949731699433"
-  }
+  "day": 32,
+  "topic": "Centripetal force: why you seem to slide outward in a turn",
+  "episode": "episodes/e032_centripetal_force_why_you_seem_to_slide_.py",
+  "title": "Why do you slide outward in a turn? #physics #shorts"
  },
  "published": [
   {
