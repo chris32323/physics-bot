@@ -1,5 +1,5 @@
 {
- "day": 32,
+ "day": 33,
  "done": [
   "Projectile motion: which angle throws the farthest?",
   "Orbits: why the Moon doesn't fall down to Earth (it falls – and keeps missing)",
@@ -21,16 +21,14 @@
   "Escape velocity: how fast you need to leave Earth for good",
   "How a rainbow forms (dispersion and the 42° angle)",
   "Why a truck is harder to stop than a car (momentum)",
-  "Centripetal force: why you seem to slide outward in a turn"
+  "Centripetal force: why you seem to slide outward in a turn",
+  "Pressure: why a knife cuts and snowshoes don't sink"
  ],
  "pending": {
-  "day": 32,
-  "topic": "Centripetal force: why you seem to slide outward in a turn",
-  "episode": "episodes/e032_centripetal_force_why_you_seem_to_slide_.py",
-  "title": "Why do you slide outward in a turn? #physics #shorts",
-  "published": {
-   "instagram": "17905146222607202"
-  }
+  "day": 33,
+  "topic": "Pressure: why a knife cuts and snowshoes don't sink",
+  "episode": "episodes/e033_pressure_why_a_knife_cuts_and_snowshoes_.py",
+  "title": "Why do snowshoes sink less? #physics #shorts"
  },
  "published": [
   {
