@@ -1,5 +1,5 @@
 {
- "day": 33,
+ "day": 34,
  "done": [
   "Projectile motion: which angle throws the farthest?",
   "Orbits: why the Moon doesn't fall down to Earth (it falls – and keeps missing)",
@@ -22,16 +22,14 @@
   "How a rainbow forms (dispersion and the 42° angle)",
   "Why a truck is harder to stop than a car (momentum)",
   "Centripetal force: why you seem to slide outward in a turn",
-  "Pressure: why a knife cuts and snowshoes don't sink"
+  "Pressure: why a knife cuts and snowshoes don't sink",
+  "Why hot air balloons rise (density)"
  ],
  "pending": {
-  "day": 33,
-  "topic": "Pressure: why a knife cuts and snowshoes don't sink",
-  "episode": "episodes/e033_pressure_why_a_knife_cuts_and_snowshoes_.py",
-  "title": "Why do snowshoes sink less? #physics #shorts",
-  "published": {
-   "instagram": "18124288082069082"
-  }
+  "day": 34,
+  "topic": "Why hot air balloons rise (density)",
+  "episode": "episodes/e034_why_hot_air_balloons_rise_density.py",
+  "title": "Why hot air balloons rise #physics #shorts"
  },
  "published": [
   {
