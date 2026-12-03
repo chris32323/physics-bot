@@ -1,5 +1,5 @@
 {
- "day": 34,
+ "day": 35,
  "done": [
   "Projectile motion: which angle throws the farthest?",
   "Orbits: why the Moon doesn't fall down to Earth (it falls – and keeps missing)",
@@ -23,16 +23,14 @@
   "Why a truck is harder to stop than a car (momentum)",
   "Centripetal force: why you seem to slide outward in a turn",
   "Pressure: why a knife cuts and snowshoes don't sink",
-  "Why hot air balloons rise (density)"
+  "Why hot air balloons rise (density)",
+  "Energy conservation on a roller coaster"
  ],
  "pending": {
-  "day": 34,
-  "topic": "Why hot air balloons rise (density)",
-  "episode": "episodes/e034_why_hot_air_balloons_rise_density.py",
-  "title": "Why hot air balloons rise #physics #shorts",
-  "published": {
-   "instagram": "18159119833521398"
-  }
+  "day": 35,
+  "topic": "Energy conservation on a roller coaster",
+  "episode": "episodes/e035_energy_conservation_on_a_roller_coaster.py",
+  "title": "Can a roller coaster climb back up? #physics #shorts"
  },
  "published": [
   {
