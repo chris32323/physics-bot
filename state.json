@@ -30,7 +30,10 @@
   "day": 35,
   "topic": "Energy conservation on a roller coaster",
   "episode": "episodes/e035_energy_conservation_on_a_roller_coaster.py",
-  "title": "Can a roller coaster climb back up? #physics #shorts"
+  "title": "Can a roller coaster climb back up? #physics #shorts",
+  "published": {
+   "instagram": "18116807039523013"
+  }
  },
  "published": [
   {
@@ -161,6 +164,12 @@
    "day": 34,
    "results": {
     "instagram": "18159119833521398"
+   }
+  },
+  {
+   "day": 35,
+   "results": {
+    "instagram": "18116807039523013"
    }
   }
  ]
