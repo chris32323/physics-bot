@@ -1,5 +1,5 @@
 {
- "day": 35,
+ "day": 36,
  "done": [
   "Projectile motion: which angle throws the farthest?",
   "Orbits: why the Moon doesn't fall down to Earth (it falls – and keeps missing)",
@@ -24,16 +24,14 @@
   "Centripetal force: why you seem to slide outward in a turn",
   "Pressure: why a knife cuts and snowshoes don't sink",
   "Why hot air balloons rise (density)",
-  "Energy conservation on a roller coaster"
+  "Energy conservation on a roller coaster",
+  "Why ice floats (the density anomaly of water)"
  ],
  "pending": {
-  "day": 35,
-  "topic": "Energy conservation on a roller coaster",
-  "episode": "episodes/e035_energy_conservation_on_a_roller_coaster.py",
-  "title": "Can a roller coaster climb back up? #physics #shorts",
-  "published": {
-   "instagram": "18116807039523013"
-  }
+  "day": 36,
+  "topic": "Why ice floats (the density anomaly of water)",
+  "episode": "episodes/e036_why_ice_floats_the_density_anomaly_of_wa.py",
+  "title": "Why does ice float when most solids sink? #physics #shorts"
  },
  "published": [
   {
