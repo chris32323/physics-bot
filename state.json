@@ -1,5 +1,5 @@
 {
- "day": 36,
+ "day": 37,
  "done": [
   "Projectile motion: which angle throws the farthest?",
   "Orbits: why the Moon doesn't fall down to Earth (it falls – and keeps missing)",
@@ -25,16 +25,14 @@
   "Pressure: why a knife cuts and snowshoes don't sink",
   "Why hot air balloons rise (density)",
   "Energy conservation on a roller coaster",
-  "Why ice floats (the density anomaly of water)"
+  "Why ice floats (the density anomaly of water)",
+  "Total internal reflection: how fiber optics carry light"
  ],
  "pending": {
-  "day": 36,
-  "topic": "Why ice floats (the density anomaly of water)",
-  "episode": "episodes/e036_why_ice_floats_the_density_anomaly_of_wa.py",
-  "title": "Why does ice float when most solids sink? #physics #shorts",
-  "published": {
-   "instagram": "18113373422525738"
-  }
+  "day": 37,
+  "topic": "Total internal reflection: how fiber optics carry light",
+  "episode": "episodes/e037_total_internal_reflection_how_fiber_opti.py",
+  "title": "How glass traps light inside a fiber #physics #shorts"
  },
  "published": [
   {
